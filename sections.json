@@ -1,0 +1,15 @@
+{
+  "Education": ["education", "b.tech", "btech", "degree", "college", "cgpa"],
+  
+  "Skills": ["skills", "skills:", "technical skills", "skill set"],
+  
+  "Projects": ["projects", "projects:", "project", "project:", "built", "developed"],
+  
+  "Experience": ["experience", "experience:", "work experience", "internship", "internships"],
+  
+  "Achievements": ["achievements", "achievements:", "awards", "certifications", "honors"],
+  
+  "Summary": ["summary", "summary:", "objective", "profile summary"],
+  
+  "Contact": ["contact", "contact:", "email", "phone", "contact info"]
+}
